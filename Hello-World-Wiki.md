@@ -4,9 +4,8 @@
 
 ### This would be a sub section of this wicked wiki. 
 
-`def codeblock():
-
+`
+def codeblock():
     print "Check out this code block!"  
-
     print "Pretty cool, eh?"
 `
