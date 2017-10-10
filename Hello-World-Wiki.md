@@ -7,5 +7,4 @@
 `
 def codeblock():
     print "Check out this code block!"  
-    print "Pretty cool, eh?"
 `
